@@ -1,0 +1,7 @@
+.focustext-word {
+  display: inline;
+}
+
+.focustext-word > .focustext-lead {
+  font-weight: 700;
+}
